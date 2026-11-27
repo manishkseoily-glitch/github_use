@@ -18,7 +18,7 @@ class MyApp extends StatelessWidget {
         body: Center(
           child: Column(
             children: [
-              Text("github learning "),
+              Text("github learnings "),
               Text("Manish branch code  "),
               Text("updated code  "),
               ElevatedButton(onPressed: (){

@@ -18,7 +18,7 @@ class MyApp extends StatelessWidget {
           child: Column(
             children: [
               Text("github learning "),
-              Text("Manish Malhi "),
+              Text("Manish branch code  "),
               Text("updated code  "),
             ],
           ),

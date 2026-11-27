@@ -15,7 +15,12 @@ class MyApp extends StatelessWidget {
           title: Text("my app bar "),
         ),
         body: Center(
-          child: Text("github learning "),
+          child: Column(
+            children: [
+              Text("github learning "),
+              Text("Manish Malhi "),
+            ],
+          ),
         ),
       ),
     );

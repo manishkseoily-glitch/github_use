@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:github_use/pages/home/presentation/ui/home_screen.dart';
 
 void main(){
   runApp(MyApp());
@@ -20,6 +21,9 @@ class MyApp extends StatelessWidget {
               Text("github learning "),
               Text("Manish branch code  "),
               Text("updated code  "),
+              ElevatedButton(onPressed: (){
+                Navigator.push(context, MaterialPageRoute(builder: ((context) => HomeScreen())));
+              }, child: Text("Home Page "))
             ],
           ),
         ),
